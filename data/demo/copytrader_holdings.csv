@@ -1,0 +1,13 @@
+portfolio,instrument,weight_pct,source_url
+Demo-Trader-Alpine,DEMO-SEMI,34,https://example.org/demo-copytrader
+Demo-Trader-Alpine,DEMO-CLOUD,28,https://example.org/demo-copytrader
+Demo-Trader-Alpine,DEMO-BANK,21,https://example.org/demo-copytrader
+Demo-Trader-Alpine,DEMO-CASH,17,https://example.org/demo-copytrader
+Demo-Trader-Harbor,DEMO-UTIL,40,https://example.org/demo-copytrader
+Demo-Trader-Harbor,DEMO-BOND,35,https://example.org/demo-copytrader
+Demo-Trader-Harbor,DEMO-BANK,25,https://example.org/demo-copytrader
+Demo-Trader-Vector,DEMO-CRYPTO,55,https://example.org/demo-copytrader
+Demo-Trader-Vector,DEMO-SEMI,30,https://example.org/demo-copytrader
+Demo-Trader-Vector,DEMO-BIOTECH,15,https://example.org/demo-copytrader
+Demo-Trader-Gapped,DEMO-OIL,60,https://example.org/demo-copytrader
+Demo-Trader-Gapped,DEMO-SOLAR,25,https://example.org/demo-copytrader
